@@ -1,0 +1,1 @@
+# 02 Datatyper, variabler, operatorer & konsol-IO DEMO
