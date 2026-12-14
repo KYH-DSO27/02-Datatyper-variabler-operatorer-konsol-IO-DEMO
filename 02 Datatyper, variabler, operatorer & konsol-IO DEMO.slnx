@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="01_VariablerOchKonstanter/01_VariablerOchKonstanter.csproj" />
+  <Project Path="02_DatatyperOchMinne/02_DatatyperOchMinne.csproj" Id="66104390-2e69-430f-8110-cbb3ebb9fe30" />
+  <Project Path="03_Operatorer&amp;Konvertering/03_Operatorer&amp;Konvertering.csproj" Id="68c824e6-0536-46c8-a469-aee210584298" />
+  <Project Path="04_KonsolIO&amp;TryParse/04_KonsolIO&amp;TryParse.csproj" Id="07268163-bdd9-4ee8-8e06-a069d1039825" />
 </Solution>
